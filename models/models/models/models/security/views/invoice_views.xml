@@ -1,0 +1,28 @@
+<odoo>
+
+    <record id="view_move_form_mechanic" model="ir.ui.view">
+        <field name="name">account.move.form.mechanic</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+
+        <field name="arch" type="xml">
+
+            <xpath expr="//sheet" position="inside">
+                <group>
+                    <field name="mechanic_id"/>
+                </group>
+            </xpath>
+
+            <xpath expr="//header" position="inside">
+
+                <button name="action_create_mechanic_commission"
+                        type="object"
+                        string="Create Mechanic Commission"
+                        class="btn-primary"/>
+
+            </xpath>
+
+        </field>
+    </record>
+
+</odoo>
